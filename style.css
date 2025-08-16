@@ -95,9 +95,6 @@ body {
   }
   .testimonial-1 {
     grid-area: 1 / span 2;
-    background-image: url('./images/bg-pattern-quotation.svg');
-    background-repeat: no-repeat;
-    background-position: 85% 1.5%;
   }
 
   .testimonial-3 {
@@ -206,5 +203,11 @@ body {
 
 .profile__name {
   font-size: 1.01rem;
+}
+
+.testimonial-1 {
+  background-image: url('./images/bg-pattern-quotation.svg');
+  background-position: 85% 1.5%;
+   background-repeat: no-repeat;
 }
 /*exception*/
